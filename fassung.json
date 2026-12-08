@@ -1,12 +1,13 @@
 {
  "kurs": "i11s26",
  "titel": "Informatik 11",
- "nr": 2,
- "datum": "2026-11-25",
+ "nr": 3,
+ "datum": "2026-12-08",
  "aenderungen": [
-  "Kleine Verbesserungen im Hintergrund. Für dich ändert sich nichts: dein Stand und deine Programme bleiben, wie sie sind."
+  "Unten auf der Kursseite gibt es jetzt „Kapitel freischalten“: Wenn ein neues Kapitel dran ist, sagt dir dein Lehrer ein Kennwort. Einmal eingeben – danach ist das Kapitel da und bleibt offen, auch auf einem anderen Rechner mit deinem Stand.",
+  "Kleinere Verbesserungen im Hintergrund. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik 11.zip",
- "sha256": "7a39e53183b92cfd4c3ef4efe7564b9aa4dda5e64f21dd6ecaceb5650cc03bef",
- "groesse": 4241671
+ "sha256": "6053ab9adfd714ea30299665c67237710aa827f6a044afa8e080db9fdef7351b",
+ "groesse": 4418001
 }
