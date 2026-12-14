@@ -1,13 +1,14 @@
 {
  "kurs": "i11s26",
  "titel": "Informatik 11",
- "nr": 3,
- "datum": "2026-12-08",
+ "nr": 4,
+ "datum": "2026-12-14",
  "aenderungen": [
-  "Unten auf der Kursseite gibt es jetzt „Kapitel freischalten“: Wenn ein neues Kapitel dran ist, sagt dir dein Lehrer ein Kennwort. Einmal eingeben – danach ist das Kapitel da und bleibt offen, auch auf einem anderen Rechner mit deinem Stand.",
-  "Kleinere Verbesserungen im Hintergrund. Dein Stand und deine Programme bleiben, wie sie sind."
+  "Neu links: eine Leiste mit allen Kapiteln und Themen. Mit einem Klick bist du im nächsten Thema. Ist sie zu, öffnet sie der Knopf „Themen“ oben links neben dem Kurstitel (oder die Taste L).",
+  "Wenn im Vortrag Code vorgeführt wird, steht die Erklärung jetzt als Untertitel unter dem Code und die Ausgabe rechts daneben.",
+  "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik 11.zip",
- "sha256": "6053ab9adfd714ea30299665c67237710aa827f6a044afa8e080db9fdef7351b",
- "groesse": 4418001
+ "sha256": "9eb5c9c565df274530ed098ebe94db15904007eda41f39edde37751cc7121f94",
+ "groesse": 4589860
 }
