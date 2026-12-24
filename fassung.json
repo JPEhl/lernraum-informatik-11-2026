@@ -1,14 +1,18 @@
 {
  "kurs": "i11s26",
  "titel": "Informatik 11",
- "nr": 4,
- "datum": "2026-12-14",
+ "nr": 5,
+ "datum": "2026-12-24",
  "aenderungen": [
-  "Neu links: eine Leiste mit allen Kapiteln und Themen. Mit einem Klick bist du im nächsten Thema. Ist sie zu, öffnet sie der Knopf „Themen“ oben links neben dem Kurstitel (oder die Taste L).",
-  "Wenn im Vortrag Code vorgeführt wird, steht die Erklärung jetzt als Untertitel unter dem Code und die Ausgabe rechts daneben.",
+  "Neu im Kopf der Seite: „Mit dem Pult verbinden“. Im Unterricht sieht deine Lehrkraft damit, wo du arbeitest, und kann dich zu einer Aufgabe schicken. Bevor du dich verbindest, steht dort, was sie sieht. Ohne deinen Klick wird nichts gesendet.",
+  "Hausaufgaben stehen als Karte auf der Kursseite, wenn deine Lehrkraft welche aufgibt. Steht im Schulportal ein Code dazu: Taste G drücken und den Code eintippen.",
+  "Die Kursseite ist übersichtlicher: Kapitel und Themen stehen als Zeilen untereinander, und du siehst, wo es für dich weitergeht.",
+  "Etwas ist unklar, falsch, oder du hast eine Idee? Mit der Nadel oben rechts (oder Taste N) markierst du jede Stelle im Lernraum. Deine Nadeln gehen mit der Abgabe mit.",
+  "Hat dein Programm ein Fenster, erscheint es direkt auf der Seite. Auch der Debugger zeigt es dort.",
+  "Neues Aussehen: Im Zahnrad wählst du hell, dunkel oder automatisch und eine von zwölf Grundfarben.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik 11.zip",
- "sha256": "9eb5c9c565df274530ed098ebe94db15904007eda41f39edde37751cc7121f94",
- "groesse": 4589860
+ "sha256": "7108619abe69a1f4f0542db0efd34cd15eb812428b47e35883b124c30d04a1cb",
+ "groesse": 6199216
 }
