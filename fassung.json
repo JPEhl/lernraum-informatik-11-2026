@@ -1,18 +1,18 @@
 {
  "kurs": "i11s26",
  "titel": "Informatik 11",
- "nr": 6,
- "datum": "2026-12-29",
+ "nr": 7,
+ "datum": "2026-12-30",
  "aenderungen": [
-  "In der Übung steht jetzt immer nur eine Aufgabe. Unten siehst du die Stufen von „Grundlagen“ bis „Knobeln“ und kommst mit einem Klick zu jeder anderen Aufgabe.",
-  "Es gibt nur noch einen Knopf „Prüfen“. Danach steht dort „Klappt“ oder der eine Satz, der dir weiterhilft.",
-  "Im Thema „Die while-Schleife“ schreibst du allein ein eigenes kleines Programm: „Der Eimer im Keller“. Es hat eine eigene Datei und geht mit der Abgabe mit.",
-  "Den Biberdamm im selben Thema schreibt zuerst jede Person allein, dann tauscht ihr und stellt euch eine Frage.",
-  "Neues Aussehen mit gut lesbarer Schrift und ruhigeren Seiten.",
-  "Öffnest du ein Programm im Vortrag noch einmal, beginnt es wieder vorn.",
+  "„Weiter“ auf der Startseite führt dich genau zu der Aufgabe, bei der du aufgehört hast.",
+  "Du siehst alle Themen bis zum Stand der Klasse und eines mehr. Hast du gefehlt, tippst du den Code aus dem Schulportal ein, dann ist alles da.",
+  "Abgeben geht in drei Schritten: Datei speichern, im Schulportal hochladen, nachsehen, ob sie dort liegt.",
+  "Fragen aus dem Unterricht beantwortest du am eigenen Rechner. Vorn ist nie zu sehen, wer was geantwortet hat.",
+  "Läuft vorn etwas, steht bei dir „Schau nach vorn“. Mit „Weiterarbeiten“ kommst du zurück, es geht nichts verloren.",
+  "Hast du alle Tipps einer Aufgabe geöffnet und hängst noch, klickst du im Unterricht auf „Bitte komm“. Dein Name steht dann nur am Pult.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik 11.zip",
- "sha256": "1483f437d1376d8460924b1f997be19fdfded5761696aa0d3d8a23125396d63a",
- "groesse": 6420607
+ "sha256": "395114f981247b64a8d8640756856b37a0df576b7650f071edf946c13c6bc5a0",
+ "groesse": 6553191
 }
