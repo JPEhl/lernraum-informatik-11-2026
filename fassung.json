@@ -1,18 +1,14 @@
 {
  "kurs": "i11s26",
  "titel": "Informatik 11",
- "nr": 8,
+ "nr": 9,
  "datum": "2026-12-31",
  "aenderungen": [
-  "Ein Thema hat drei Reiter: Verstehen, Üben, Nachschlagen.",
-  "Unter „Verstehen“ liest du einen Abschnitt nach dem anderen. Darüber stehen die Folien der Stunde als kleine Bilder.",
-  "Hängst du bei einer Aufgabe, steht an der Hilfe, welcher Abschnitt dazu passt. Danach geht es zurück zur Aufgabe, und was du getippt hast, ist noch da.",
-  "Unter „Nachschlagen“ findest du Befehle auch mit deutschen Wörtern, zum Beispiel „wiederholen“.",
-  "Markierst du einen Satz in der Erklärung, kannst du dir eine Notiz dazu schreiben. Sie bleibt bei dir, außer du kreuzt „An die Lehrkraft“ an.",
-  "Hast du gefehlt, führt dich der Code aus dem Schulportal zu „Das war dran“: ansehen, üben, Hausaufgabe.",
+  "Am Struktogramm zeigen Striche, wie oft der Kopf einer Schleife geprüft wurde und wie oft ihr Rumpf gelaufen ist.",
+  "Bist du in der Stunde mit dem Pult verbunden, kommt dort genau die Datei der Aufgabe an, an der du sitzt, auch eine Webseite.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik 11.zip",
- "sha256": "bdac6b7efe18d143004a503b344ba755483e26463348a992103f96bc338b08db",
- "groesse": 8696067
+ "sha256": "d3459ccd6f8c1376a9711a99c7abffb4633402e4f0b31211deaac4f1ea538ec1",
+ "groesse": 8735062
 }
