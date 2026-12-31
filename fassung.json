@@ -1,18 +1,18 @@
 {
  "kurs": "i11s26",
  "titel": "Informatik 11",
- "nr": 7,
- "datum": "2026-12-30",
+ "nr": 8,
+ "datum": "2026-12-31",
  "aenderungen": [
-  "„Weiter“ auf der Startseite führt dich genau zu der Aufgabe, bei der du aufgehört hast.",
-  "Du siehst alle Themen bis zum Stand der Klasse und eines mehr. Hast du gefehlt, tippst du den Code aus dem Schulportal ein, dann ist alles da.",
-  "Abgeben geht in drei Schritten: Datei speichern, im Schulportal hochladen, nachsehen, ob sie dort liegt.",
-  "Fragen aus dem Unterricht beantwortest du am eigenen Rechner. Vorn ist nie zu sehen, wer was geantwortet hat.",
-  "Läuft vorn etwas, steht bei dir „Schau nach vorn“. Mit „Weiterarbeiten“ kommst du zurück, es geht nichts verloren.",
-  "Hast du alle Tipps einer Aufgabe geöffnet und hängst noch, klickst du im Unterricht auf „Bitte komm“. Dein Name steht dann nur am Pult.",
+  "Ein Thema hat drei Reiter: Verstehen, Üben, Nachschlagen.",
+  "Unter „Verstehen“ liest du einen Abschnitt nach dem anderen. Darüber stehen die Folien der Stunde als kleine Bilder.",
+  "Hängst du bei einer Aufgabe, steht an der Hilfe, welcher Abschnitt dazu passt. Danach geht es zurück zur Aufgabe, und was du getippt hast, ist noch da.",
+  "Unter „Nachschlagen“ findest du Befehle auch mit deutschen Wörtern, zum Beispiel „wiederholen“.",
+  "Markierst du einen Satz in der Erklärung, kannst du dir eine Notiz dazu schreiben. Sie bleibt bei dir, außer du kreuzt „An die Lehrkraft“ an.",
+  "Hast du gefehlt, führt dich der Code aus dem Schulportal zu „Das war dran“: ansehen, üben, Hausaufgabe.",
   "Kleinere Verbesserungen. Dein Stand und deine Programme bleiben, wie sie sind."
  ],
  "zip": "Lernraum Informatik 11.zip",
- "sha256": "395114f981247b64a8d8640756856b37a0df576b7650f071edf946c13c6bc5a0",
- "groesse": 6553191
+ "sha256": "bdac6b7efe18d143004a503b344ba755483e26463348a992103f96bc338b08db",
+ "groesse": 8696067
 }
